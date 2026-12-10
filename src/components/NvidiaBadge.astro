@@ -1,0 +1,22 @@
+---
+// Distintivo oficial NVIDIA Inception: no recolorear, filtrar ni deformar (spec 046).
+// El archivo no dice "Member": la membresía se declara en el texto que lo acompaña.
+interface Props {
+    file: 'nvidia-inception-member.svg' | 'nvidia-inception-member-mono.svg';
+    width: number;
+    height: number;
+    class?: string;
+}
+const { file, width, height, class: className } = Astro.props;
+---
+<figure class:list={["flex flex-col gap-4", className]}>
+    <img
+        src={import.meta.env.BASE_URL + "images/" + file}
+        alt="NVIDIA Inception Program Member"
+        width={width}
+        height={height}
+        loading="lazy"
+        class="max-w-full h-auto"
+    />
+    <figcaption class="font-body text-xs">PLAI es miembro oficial del programa NVIDIA Inception.</figcaption>
+</figure>

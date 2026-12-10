@@ -1,6 +1,7 @@
 ---
 // Footer.astro
 import { BUILT_ON } from '../data/atribucion';
+import NvidiaBadge from './NvidiaBadge.astro';
 ---
 <footer class="bg-plai-dark text-white pt-14 pb-8 border-t border-white/[0.06]">
     <div class="container mx-auto px-4">
@@ -63,6 +64,8 @@ import { BUILT_ON } from '../data/atribucion';
             </div>
 
         </div>
+
+        <NvidiaBadge file="nvidia-inception-member-mono.svg" width={148} height={64} class="items-center md:items-start text-center md:text-left text-gray-400 mb-8" />
 
         <!-- Bottom bar -->
         <div class="border-t border-white/[0.06] pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-gray-500 font-body text-xs">

@@ -14,6 +14,7 @@ No se implementa con preguntas abiertas que bloqueen la tarea.
 | Spec | Estado |
 |---|---|
 | [045 Atribución Google Cloud / Gemini](045-atribucion-google-cloud/spec.md) | Fase 1 implementada, falta revisión visual; Fase 2 espera aprobación de Google |
+| [046 NVIDIA Inception](046-nvidia-inception/spec.md) | Implementada, falta revisión visual y validar resguardo y tamaño |
 
-Orden: 045 y luego 046, porque ambas tocan `TechStack.astro` y `Footer.astro`.
+Orden: 045 y luego 046. Ambas tocan `TechStack.astro` y `Footer.astro` (no en paralelo).
 El PR #44 también toca `Footer.astro`, en otras líneas.

@@ -1,5 +1,6 @@
 ---
 // Plataforma.astro — SaaS product showcase
+import { BUILT_WITH_GEMINI } from '../data/atribucion';
 ---
 <section id="plataforma" class="py-24 bg-plai-black relative overflow-hidden">
     <!-- Decorative background -->
@@ -146,6 +147,7 @@
                         <div class="w-10 h-10 bg-plai-magenta rounded-xl flex items-center justify-center font-heading font-black text-white text-sm mb-4">3</div>
                         <h4 class="font-heading font-bold text-white mb-2">La plataforma trabaja</h4>
                         <p class="text-gray-400 font-body text-sm leading-relaxed">GEMA publica contenido. ERI atiende clientes. Todo automatizado, sin intervención manual.</p>
+                        <p class="text-gray-400 font-body text-xs mt-3">ERI: <span lang="en">{BUILT_WITH_GEMINI}</span></p>
                     </div>
                     <div class="hidden lg:block absolute top-1/2 -right-3 w-6 h-px bg-gradient-to-r from-plai-magenta/50 to-transparent"></div>
                 </div>

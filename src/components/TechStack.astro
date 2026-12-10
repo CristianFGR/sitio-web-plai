@@ -1,58 +1,19 @@
 ---
-// TechStack.astro — "Powered by" section signaling GCP usage to Google reviewers
+// TechStack.astro — Stack tecnológico y atribución oficial
+import { BUILT_ON, BUILT_WITH_GEMINI } from '../data/atribucion';
+import NvidiaBadge from './NvidiaBadge.astro';
 ---
 <section class="py-16 bg-gray-50 border-y border-gray-100">
     <div class="container mx-auto px-4">
         <div class="text-center mb-10" data-animate>
             <p class="text-xs font-body font-bold uppercase tracking-widest text-gray-400 mb-2">Infraestructura</p>
             <h2 class="text-2xl md:text-3xl font-heading font-bold text-plai-dark">Construido sobre tecnología de clase mundial</h2>
-            <p class="text-gray-500 font-body text-sm mt-3 max-w-xl mx-auto">
-                PLAI opera sobre Google Cloud Platform.
-            </p>
+            <p lang="en" class="text-plai-text font-body text-sm font-semibold mt-3">{BUILT_ON}</p>
+            <p lang="en" class="text-plai-text font-body text-sm font-semibold mt-1">{BUILT_WITH_GEMINI}</p>
         </div>
 
         <!-- Tech logos grid -->
         <div class="flex flex-wrap justify-center items-center gap-6 md:gap-10 max-w-4xl mx-auto" data-animate>
-
-            <!-- Google Cloud -->
-            <div class="group flex flex-col items-center gap-2 opacity-60 hover:opacity-100 transition-opacity duration-300 cursor-default">
-                <div class="w-14 h-14 rounded-2xl bg-white shadow-sm border border-gray-100 flex items-center justify-center group-hover:shadow-md transition-shadow duration-300">
-                    <svg viewBox="0 0 64 64" class="w-9 h-9" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M32 12.7l11.3 6.5v13L32 38.7 20.7 32.2v-13z" fill="#4285F4"/>
-                        <path d="M43.3 19.2L54.6 25.7v13L43.3 45.2v-13l-11.3-6.5z" fill="#34A853"/>
-                        <path d="M20.7 19.2v13L9.4 38.7V25.7z" fill="#FBBC05"/>
-                        <path d="M32 38.7l11.3 6.5v13L32 64.7 20.7 58.2v-13z" fill="#EA4335"/>
-                    </svg>
-                </div>
-                <span class="text-xs font-body font-semibold text-gray-500 group-hover:text-plai-primary transition-colors">Google Cloud</span>
-            </div>
-
-            <!-- Firebase -->
-            <div class="group flex flex-col items-center gap-2 opacity-60 hover:opacity-100 transition-opacity duration-300 cursor-default">
-                <div class="w-14 h-14 rounded-2xl bg-white shadow-sm border border-gray-100 flex items-center justify-center group-hover:shadow-md transition-shadow duration-300">
-                    <svg viewBox="0 0 48 48" class="w-8 h-8" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M8 37L16.7 8.4l7.6 13.8z" fill="#FFA000"/>
-                        <path d="M24.3 22.2L16.7 8.4 8 37z" fill="#F57F17"/>
-                        <path d="M29.2 16.3l-4.9 5.9L16.7 8.4z" fill="#FFCA28"/>
-                        <path d="M8 37l21.2-20.7 7.3 12.4z" fill="#FFA000"/>
-                        <path d="M36.5 28.7L29.2 16.3 36.5 29.7z" fill="#F57F17"/>
-                        <path d="M8 37l28.5-8.3L41 37z" fill="#FFCA28"/>
-                    </svg>
-                </div>
-                <span class="text-xs font-body font-semibold text-gray-500 group-hover:text-plai-primary transition-colors">Firebase</span>
-            </div>
-
-            <!-- Cloud Run -->
-            <div class="group flex flex-col items-center gap-2 opacity-60 hover:opacity-100 transition-opacity duration-300 cursor-default">
-                <div class="w-14 h-14 rounded-2xl bg-white shadow-sm border border-gray-100 flex items-center justify-center group-hover:shadow-md transition-shadow duration-300">
-                    <svg viewBox="0 0 48 48" class="w-8 h-8" xmlns="http://www.w3.org/2000/svg">
-                        <rect x="8" y="8" width="32" height="32" rx="6" fill="#4285F4" opacity="0.15"/>
-                        <path d="M24 14l10 6v12l-10 6-10-6V20z" fill="none" stroke="#4285F4" stroke-width="2.5" stroke-linejoin="round"/>
-                        <path d="M24 14v12M34 20l-10 6M14 20l10 6" stroke="#4285F4" stroke-width="1.5" stroke-linecap="round"/>
-                    </svg>
-                </div>
-                <span class="text-xs font-body font-semibold text-gray-500 group-hover:text-plai-primary transition-colors">Cloud Run</span>
-            </div>
 
             <!-- WhatsApp Business API -->
             <div class="group flex flex-col items-center gap-2 opacity-60 hover:opacity-100 transition-opacity duration-300 cursor-default">
@@ -98,6 +59,8 @@
             </div>
 
         </div>
+
+        <NvidiaBadge file="nvidia-inception-member.svg" width={222} height={96} class="items-center text-center text-plai-text mt-10 p-6" />
 
     </div>
 </section>

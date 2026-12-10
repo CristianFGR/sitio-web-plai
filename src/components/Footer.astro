@@ -1,5 +1,7 @@
 ---
 // Footer.astro
+import { BUILT_ON } from '../data/atribucion';
+import NvidiaBadge from './NvidiaBadge.astro';
 ---
 <footer class="bg-plai-dark text-white pt-14 pb-8 border-t border-white/[0.06]">
     <div class="container mx-auto px-4">
@@ -63,10 +65,15 @@
 
         </div>
 
+        <NvidiaBadge file="nvidia-inception-member-mono.svg" width={148} height={64} class="items-center md:items-start text-center md:text-left text-gray-400 mb-8" />
+
         <!-- Bottom bar -->
         <div class="border-t border-white/[0.06] pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-gray-500 font-body text-xs">
             <p>&copy; {new Date().getFullYear()} PLAI. Todos los derechos reservados.</p>
-            <p class="text-gray-600">Hecho en Chile 🇨🇱 · Infraestructura en Google Cloud Platform</p>
+            <div class="text-gray-400 text-center sm:text-right">
+                <p>Hecho en Chile 🇨🇱</p>
+                <p lang="en">{BUILT_ON}</p>
+            </div>
         </div>
 
     </div>
